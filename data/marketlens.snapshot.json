@@ -2,28 +2,28 @@
   "metadata": {
     "source": "collector",
     "status": "partial",
-    "updatedAt": "2026-12-02T08:19:07.915Z",
-    "reachableSources": 15,
+    "updatedAt": "2026-12-02T17:59:58.592Z",
+    "reachableSources": 13,
     "totalSources": 25,
     "manualDeals": 2,
     "verifiedRouteTargets": 2,
     "totalRouteTargets": 4,
-    "verifiedCandidateRouteTargets": 16,
-    "totalCandidateRouteTargets": 24,
-    "candidateRouteFailures": 8,
+    "verifiedCandidateRouteTargets": 8,
+    "totalCandidateRouteTargets": 14,
+    "candidateRouteFailures": 6,
     "candidateKpi": {
-      "total": 52,
-      "ready": 10,
+      "total": 22,
+      "ready": 9,
       "missingPeriod": 0,
-      "missingPrice": 25,
+      "missingPrice": 3,
       "stalePrice": 0,
-      "missingRoute": 17,
-      "blogSns": 46,
-      "withProductName": 52,
-      "routeChecked": 52,
-      "routeAlive": 18
+      "missingRoute": 10,
+      "blogSns": 16,
+      "withProductName": 22,
+      "routeChecked": 22,
+      "routeAlive": 9
     },
-    "learningProducts1y": 559
+    "learningProducts1y": 561
   },
   "deals": [
     {
@@ -97,24 +97,24 @@
       "action": "公式ニュース確認: ドラゴンクエスト メタリックモンスターズギャラリー スライム ロトブルーバージョンの発売/予約導線を確認",
       "startDate": "2026-05-27",
       "endDate": "2026-06-25",
-      "historyHits": 274,
+      "historyHits": 275,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "DMM通販 プレミアホビー商品抽選販売",
-      "context": "周年 / 公式グッズ / コラボ / 記念コンテンツ / 発売予定 / X話題 / 可愛い系",
+      "context": "周年 / 公式グッズ / 記念コンテンツ / 発売予定 / X話題 / 可愛い系",
       "score": 93,
       "type": "抽選",
-      "change24h": "公式 01/30",
+      "change24h": "公式 09/04",
       "source": "公式",
       "confidence": "高",
       "action": "公式ニュース確認: DMM通販 プレミアホビー商品抽選販売の発売/予約導線を確認",
-      "startDate": "2027-01-30",
-      "endDate": "2027-02-28",
-      "historyHits": 274,
+      "startDate": "2025-09-04",
+      "endDate": "2025-10-03",
+      "historyHits": 275,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "プレミアムバンダイ限定 S.H.Figuarts",
@@ -127,9 +127,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ドラクエ メタリックモンスターズ在庫薄",
@@ -142,9 +142,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケカ周辺サプライ新作",
@@ -157,9 +157,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケカ抽選・再販速報",
@@ -172,9 +172,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 230,
+      "historyHits": 231,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケカ再販・抽選情報",
@@ -187,9 +187,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 230,
+      "historyHits": 231,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケカ抽選・再販まとめ",
@@ -202,9 +202,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 230,
+      "historyHits": 231,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ONE PIECE コラボ時計・限定グッズ",
@@ -217,9 +217,9 @@
       "action": "公式ニュース確認: GARRACK ONE PIECE スマートウォッチ シャンクスモデルの発売/予約導線を確認",
       "startDate": "2026-05-29",
       "endDate": "2026-06-27",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "コラボG-SHOCK / CasiOak新作",
@@ -232,9 +232,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-22",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "品薄・完売ブログ監視",
@@ -247,24 +247,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-11-23",
       "endDate": "2026-12-06",
-      "historyHits": 265,
+      "historyHits": 266,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック 覚醒の鼓動",
-      "context": "ブログ抽出 / 完売",
-      "score": 72,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/23",
-      "source": "転売LABO",
-      "confidence": "中",
-      "startDate": "2022-05-10",
-      "endDate": "2022-05-13",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 20,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-11-23T03:30:58.252Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム MEG… 次の記事",
@@ -274,12 +259,12 @@
       "change24h": "抽出 11/03",
       "source": "転売LABO",
       "confidence": "中",
-      "startDate": "2021-01-24",
-      "endDate": "2023-12-18",
+      "startDate": "2023-01-06",
+      "endDate": "2024-04-11",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 63,
+      "historyHits": 64,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
@@ -289,12 +274,12 @@
       "change24h": "抽出 11/03",
       "source": "転売LABO",
       "confidence": "高",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック",
@@ -304,12 +289,12 @@
       "change24h": "抽出 11/03",
       "source": "転売LABO",
       "confidence": "高",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲームMEGAシリーズの拡張パックです",
@@ -319,12 +304,12 @@
       "change24h": "抽出 11/03",
       "source": "転売LABO",
       "confidence": "高",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 63,
+      "historyHits": 64,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム",
@@ -334,12 +319,12 @@
       "change24h": "抽出 11/03",
       "source": "転売LABO",
       "confidence": "高",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケカ",
@@ -352,9 +337,9 @@
       "startDate": "2026-05-31",
       "endDate": "2026-06-28",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 2026年6月28日",
@@ -367,9 +352,9 @@
       "startDate": "2026-05-31",
       "endDate": "2026-06-28",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ポケモンカードゲーム ハイクラスパック",
@@ -382,9 +367,9 @@
       "startDate": "2026-05-31",
       "endDate": "2026-06-28",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ワンピースースースカード",
@@ -397,9 +382,9 @@
       "startDate": "2026-08-03",
       "endDate": "2026-08-22",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 216,
+      "historyHits": 217,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "ワンピースースースカードゲーム 決戦の刻",
@@ -412,9 +397,9 @@
       "startDate": "2026-08-03",
       "endDate": "2026-08-22",
       "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 216,
+      "historyHits": 217,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "えみのせどり部屋 品薄監視",
@@ -427,489 +412,39 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-01",
       "endDate": "2026-12-14",
-      "historyHits": 264,
+      "historyHits": 265,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "プレ値SNS監視",
-      "context": "コラボ / 発売予定 / X話題",
-      "score": 84,
+      "context": "SNS / プレ値 / 完売",
+      "score": 50,
       "type": "SNS監視",
       "change24h": "公式 12/02",
       "source": "公式",
-      "confidence": "高",
-      "action": "公式ニュース確認: 3度の飯よりプレミアム 完売ウォッチの発売/予約導線を確認",
+      "confidence": "低",
+      "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-15",
-      "historyHits": 263,
+      "historyHits": 264,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10/26)",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2026-10-28",
-      "endDate": "2026-11-10",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "品薄注意報 (1)",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2010-08-07",
-      "endDate": "2010-08-20",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 184,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "タカラトミー ディズニー・ロルカナ ブースターパックハイペリアシティ BOX",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 69,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "中",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 95,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "フィギュア",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 186,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "ドラゴンボールZ 孫悟空 01 -限定復刻仕様版- 完成品フィギュア",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 169,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム いちろーがお届けする",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "フィギュア (401)",
-      "context": "ブログ抽出 / プレミアム",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "3度の飯よりプレミアム",
-      "confidence": "高",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 168,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "しなかん 品薄完売監視",
-      "context": "周年 / 特設ページ / 公式グッズ / コラボ / 記念コンテンツ / 発売予定 / 可愛い系",
+      "context": "ブログ / 完売 / 再販",
       "score": 50,
       "type": "ブログ監視",
-      "change24h": "公式 11/30",
+      "change24h": "公式 12/02",
       "source": "公式",
       "confidence": "低",
       "action": "公式ページを再取得して内容を確認",
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-13",
-      "historyHits": 264,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "品薄完売ブログ しなかん！",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 83,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 184,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじONLINE ★ HMV＆BOOKS限定グッズ ★ セブンネット限定特典 一括検索 ★ アニメイト・・・リラックマ ★ タワーレコード・・・RILAKKUMA 宝島チャンネル タン",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 71,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 7,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-09-21T00:51:36.266Z"
-    },
-    {
-      "keyword": "一番くじ Happyくじ サンリオ Sanrio #Tamagotchi #たまごっち #タマゴッチ ============================= 一番くじ サンリオ 当たり",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 71,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 1,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-09-15T15:18:47.944Z"
-    },
-    {
-      "keyword": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋 / au PAY ヤフオク！",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 71,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 10,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-11-26T19:53:55.078Z"
-    },
-    {
-      "keyword": "16時予約解禁!!バンダイ・メガハウスフィギュア!!",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 174,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ 仮面ライダーマイス＆仮面ライダーゼッツ",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 13,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ Tamagotchi ～夜空で発見！？12星座とたまごっち～",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 20,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "サンリオ福袋&ヨド抽選締切間近",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 77,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 3,
-      "historyRecentHits": 3,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ドラゴンボール Fantastic Adventure 3",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 83,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 17,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじONLINE ★ プレミアムバンダイ ★ トイザらス ★ メガハウス ★ ホビーストック ★ ムービック通販 ★ アニメイト ★ タカラトミーモール ★ アキバ☆ソフマップ ★ 駿",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 73,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/30",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 8,
-      "historyRecentHits": 1,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "DMM.com 抽選販売",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
       "startDate": "2026-12-02",
       "endDate": "2026-12-15",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 21,
-      "historyRecentHits": 6,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "フィギュア",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 77,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/27",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 186,
+      "historyHits": 265,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ゴジラ 怪獣乱舞-ゼロの鼓動-",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 77,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/27",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 42,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY 』が販売開始となります",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/01",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじONLINE （ 販売先リンク ） その他",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/01",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 183,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ペルソナ５ ザ・ロイヤル #女神転生 #アトラス #ペルソナ ============================= 一番くじ ペルソナ５ ザ・ロイヤル ★ 一番くじ ペルソ",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/01",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "スクエニ“ドラクエ”新作くじ＆限定コラボグッズほか!!",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 8,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじONLINE 一番くじ 『ペルソナ』シリーズ 一番くじ NieR:Automata Ver1.1a ジェラートピケ ドラクエ初コラボ ・ GELATO PIQUE encounte",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 15,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考： 一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon（アマゾン）一括検索",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 23,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "一番くじ 11月2週 / 1週 / 10月5週 ほか その他",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 85,
-      "type": "ブログ抽出",
-      "change24h": "抽出 12/02",
-      "source": "しなかん",
-      "confidence": "高",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 8,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
-    },
-    {
-      "keyword": "フィギュア (1350)",
-      "context": "ブログ抽出 / 品薄完売ブログ　しなかん！",
-      "score": 77,
-      "type": "ブログ抽出",
-      "change24h": "抽出 11/27",
-      "source": "しなかん",
-      "confidence": "中",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "action": "導線・価格・期間を再確認して候補判定",
-      "historyHits": 168,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "keyword": "転売ヤーかなえ 品薄監視",
@@ -922,9 +457,9 @@
       "action": "公式ページを再取得して内容を確認",
       "startDate": "2026-12-02",
       "endDate": "2026-12-15",
-      "historyHits": 258,
+      "historyHits": 259,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z"
+      "historyLastSeen": "2026-12-02T08:19:07.915Z"
     }
   ],
   "discoveryCandidates": [
@@ -952,9 +487,9 @@
       "marketPriceSource": "deal-sell-price",
       "marketObservedAt": null,
       "retailPriceSource": "deal-buy-price",
-      "historyHits": 274,
+      "historyHits": 275,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
@@ -965,20 +500,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 274,
+      "learningMentions1y": 275,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:58.847Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.019Z",
       "routeFinalUrl": "https://www.dragonquest.jp/news/detail/4245/",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.847Z",
+        "checkedAt": "2026-12-02T18:00:41.019Z",
         "sourceStatus": "200",
         "finalUrl": "https://www.dragonquest.jp/news/detail/4245/",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1006,9 +541,9 @@
       "marketPriceSource": "deal-sell-price",
       "marketObservedAt": null,
       "retailPriceSource": "deal-buy-price",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "sns",
       "sourceReliability": "medium",
       "scoreAxes": {
@@ -1019,17 +554,17 @@
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 269,
+      "learningMentions1y": 270,
       "routeAlive": false,
       "routeUsable": true,
       "routeStatus": "404",
-      "routeCheckedAt": "2026-12-02T08:19:58.922Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.187Z",
       "routeFinalUrl": "https://store.jp.square-enix.com/category/263/MW36259.html",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.922Z",
+        "checkedAt": "2026-12-02T18:00:41.187Z",
         "sourceStatus": "404",
         "finalUrl": "https://store.jp.square-enix.com/category/263/MW36259.html",
         "summary": "接続未確認",
@@ -1062,9 +597,9 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "sns",
       "sourceReliability": "medium",
       "scoreAxes": {
@@ -1075,17 +610,17 @@
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 269,
+      "learningMentions1y": 270,
       "routeAlive": false,
       "routeUsable": true,
       "routeStatus": "404",
-      "routeCheckedAt": "2026-12-02T08:19:58.943Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.115Z",
       "routeFinalUrl": "https://store.jp.square-enix.com/category/DQMM_R2601/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.943Z",
+        "checkedAt": "2026-12-02T18:00:41.115Z",
         "sourceStatus": "404",
         "finalUrl": "https://store.jp.square-enix.com/category/DQMM_R2601/",
         "summary": "接続未確認",
@@ -1118,9 +653,9 @@
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
@@ -1131,17 +666,17 @@
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 269,
+      "learningMentions1y": 270,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:19:58.913Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.168Z",
       "routeFinalUrl": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site&kupver=salesforce-2.1.0",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:58.913Z",
+        "checkedAt": "2026-12-02T18:00:41.168Z",
         "sourceStatus": "403",
         "finalUrl": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site&kupver=salesforce-2.1.0",
         "summary": "接続未確認",
@@ -1175,9 +710,9 @@
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
@@ -1188,20 +723,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 269,
+      "learningMentions1y": 270,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:58.755Z",
+      "routeCheckedAt": "2026-12-02T18:00:40.898Z",
       "routeFinalUrl": "https://one-piece.com/news/79661/index.html",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.755Z",
+        "checkedAt": "2026-12-02T18:00:40.898Z",
         "sourceStatus": "200",
         "finalUrl": "https://one-piece.com/news/79661/index.html",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1229,9 +764,9 @@
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
@@ -1242,20 +777,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 269,
+      "learningMentions1y": 270,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:58.755Z",
+      "routeCheckedAt": "2026-12-02T18:00:40.898Z",
       "routeFinalUrl": "https://one-piece.com/news/79661/index.html",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.755Z",
+        "checkedAt": "2026-12-02T18:00:40.898Z",
         "sourceStatus": "200",
         "finalUrl": "https://one-piece.com/news/79661/index.html",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1283,9 +818,9 @@
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
       "retailPriceSource": null,
-      "historyHits": 273,
+      "historyHits": 274,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
@@ -1296,17 +831,17 @@
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 272,
+      "learningMentions1y": 273,
       "routeAlive": false,
       "routeUsable": true,
       "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:19:58.735Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.039Z",
       "routeFinalUrl": "https://gshock.casio.com/jp/products/recommend/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": true,
-        "checkedAt": "2026-12-02T08:19:58.735Z",
+        "checkedAt": "2026-12-02T18:00:41.039Z",
         "sourceStatus": "403",
         "finalUrl": "https://gshock.casio.com/jp/products/recommend/",
         "summary": "接続未確認",
@@ -1339,91 +874,35 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": null,
-      "historyHits": 265,
+      "historyHits": 266,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "scoreAxes": {
-        "speed": 4,
+        "speed": 2,
         "route": 20,
         "period": 20,
         "price": 5,
         "repeat": 20,
-        "total": 69
+        "total": 67
       },
-      "learningMentions1y": 265,
+      "learningMentions1y": 266,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:59.888Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.793Z",
       "routeFinalUrl": "https://tenbailabo.com/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.888Z",
+        "checkedAt": "2026-12-02T18:00:41.793Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック 覚醒の鼓動",
-      "trend": "品薄・完売ブログ監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 87,
-      "priceData": "取得",
-      "tradeVolume": "要確認",
-      "marginSignal": "速報性4/20 導線20/20 期間20/20 価格20/20 反復8/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "完売由来 / 記事抽出",
-      "missingData": "発売後の成約価格、送料サイズ、相場価格",
-      "sourceUrl": "https://www.pokemoncenter-online.com/4521329435053.html",
-      "retailPrice": 1980,
-      "retailPriceLabel": "抽出価格 ¥1,980",
-      "retailPriceSource": "blog-sns-article",
-      "startDate": "2022-05-10",
-      "endDate": "2022-05-13",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 20,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-11-23T03:30:58.252Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 14,
-        "total": 74
-      },
-      "learningMentions1y": 15,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:19:59.221Z",
-      "routeFinalUrl": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site%2Fja_JP%2FProduct-Show%3Fpid%3D4521329435053&kupver=salesforce-2.1.0",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.221Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site%2Fja_JP%2FProduct-Show%3Fpid%3D4521329435053&kupver=salesforce-2.1.0",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
         ]
       }
     },
@@ -1444,17 +923,17 @@
       "retailPrice": 9500,
       "retailPriceLabel": "抽出価格 ¥9,500",
       "retailPriceSource": "blog-sns-article",
-      "startDate": "2021-01-24",
-      "endDate": "2023-12-18",
+      "startDate": "2023-01-06",
+      "endDate": "2024-04-11",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "marketPrice": 19554,
       "marketPriceLabel": "相場 19,554円（履歴補完）",
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
-      "historyHits": 63,
+      "historyHits": 64,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1463,20 +942,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 39,
+      "learningMentions1y": 40,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.205Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.908Z",
       "routeFinalUrl": "https://tenbailabo.com/starbucks-lucky-bag-2027",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.205Z",
+        "checkedAt": "2026-12-02T18:00:41.908Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/starbucks-lucky-bag-2027",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1497,17 +976,17 @@
       "retailPrice": 6000,
       "retailPriceLabel": "抽出価格 ¥6,000",
       "retailPriceSource": "blog-sns-article",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "marketPrice": null,
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1516,20 +995,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 56,
+      "learningMentions1y": 57,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:59.522Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.443Z",
       "routeFinalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.522Z",
+        "checkedAt": "2026-12-02T18:00:41.443Z",
         "sourceStatus": "200",
         "finalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
         ]
@@ -1552,17 +1031,17 @@
       "retailPrice": 6000,
       "retailPriceLabel": "抽出価格 ¥6,000",
       "retailPriceSource": "blog-sns-article",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "marketPrice": null,
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1571,20 +1050,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 218,
+      "learningMentions1y": 219,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:59.522Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.443Z",
       "routeFinalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.522Z",
+        "checkedAt": "2026-12-02T18:00:41.443Z",
         "sourceStatus": "200",
         "finalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
         ]
@@ -1607,17 +1086,17 @@
       "retailPrice": 6000,
       "retailPriceLabel": "抽出価格 ¥6,000",
       "retailPriceSource": "blog-sns-article",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "marketPrice": 19554,
       "marketPriceLabel": "相場 19,554円（履歴補完）",
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
-      "historyHits": 63,
+      "historyHits": 64,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1626,20 +1105,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 46,
+      "learningMentions1y": 47,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:59.522Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.443Z",
       "routeFinalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.522Z",
+        "checkedAt": "2026-12-02T18:00:41.443Z",
         "sourceStatus": "200",
         "finalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
         ]
@@ -1662,17 +1141,17 @@
       "retailPrice": 6000,
       "retailPriceLabel": "抽出価格 ¥6,000",
       "retailPriceSource": "blog-sns-article",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "marketPrice": 19554,
       "marketPriceLabel": "相場 19,554円（履歴補完）",
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1681,20 +1160,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 63,
+      "learningMentions1y": 64,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:19:59.522Z",
+      "routeCheckedAt": "2026-12-02T18:00:41.443Z",
       "routeFinalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:19:59.522Z",
+        "checkedAt": "2026-12-02T18:00:41.443Z",
         "sourceStatus": "200",
         "finalUrl": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
-        "summary": "接続 12/02 08:19",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
         ]
@@ -1725,9 +1204,9 @@
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 269,
+      "historyHits": 270,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1736,20 +1215,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 218,
+      "learningMentions1y": 219,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.250Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.376Z",
       "routeFinalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.250Z",
+        "checkedAt": "2026-12-02T18:00:42.376Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1778,9 +1257,9 @@
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1789,20 +1268,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 56,
+      "learningMentions1y": 57,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.250Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.376Z",
       "routeFinalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.250Z",
+        "checkedAt": "2026-12-02T18:00:42.376Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1831,9 +1310,9 @@
       "marketPriceLabel": "相場 19,554円（履歴補完）",
       "marketPriceSource": "history-median",
       "marketObservedAt": null,
-      "historyHits": 218,
+      "historyHits": 219,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1842,20 +1321,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 218,
+      "learningMentions1y": 219,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.250Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.376Z",
       "routeFinalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.250Z",
+        "checkedAt": "2026-12-02T18:00:42.376Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1884,9 +1363,9 @@
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 216,
+      "historyHits": 217,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1895,20 +1374,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 172,
+      "learningMentions1y": 173,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.265Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.403Z",
       "routeFinalUrl": "https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.265Z",
+        "checkedAt": "2026-12-02T18:00:42.403Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1937,9 +1416,9 @@
       "marketPriceLabel": null,
       "marketPriceSource": null,
       "marketObservedAt": null,
-      "historyHits": 216,
+      "historyHits": 217,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "scoreAxes": {
         "speed": 0,
         "route": 20,
@@ -1948,20 +1427,20 @@
         "repeat": 20,
         "total": 80
       },
-      "learningMentions1y": 216,
+      "learningMentions1y": 217,
       "routeAlive": true,
       "routeUsable": true,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.265Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.403Z",
       "routeFinalUrl": "https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
       "routeVerification": {
         "status": "verified",
         "alive": true,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.265Z",
+        "checkedAt": "2026-12-02T18:00:42.403Z",
         "sourceStatus": "200",
         "finalUrl": "https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": []
       }
     },
@@ -1989,33 +1468,33 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 264,
+      "historyHits": 265,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "official",
       "sourceReliability": "high",
       "scoreAxes": {
-        "speed": 20,
+        "speed": 18,
         "route": 20,
         "period": 20,
         "price": 20,
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 264,
+      "learningMentions1y": 265,
       "routeAlive": false,
       "routeUsable": false,
       "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.045Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.233Z",
       "routeFinalUrl": "https://emisresaleroom.com/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": false,
-        "checkedAt": "2026-12-02T08:20:01.045Z",
+        "checkedAt": "2026-12-02T18:00:42.233Z",
         "sourceStatus": "200",
         "finalUrl": "https://emisresaleroom.com/",
-        "summary": "接続 12/02 08:20",
+        "summary": "接続 12/02 18:00",
         "issues": [
           "導線が汎用ページ"
         ]
@@ -2030,11 +1509,11 @@
       "priceData": "投稿ベース",
       "tradeVolume": "要確認",
       "marginSignal": "プレ値幅と完売報告の重なりを重視",
-      "reason": "三度の飯よりプレミアムを確認。コラボ / 発売予定 / X話題を検知。固定URLのため精度高で追跡。",
+      "reason": "プレミアムの公式ページ確認に失敗。次回取得まで追加候補止まり。",
       "confidence": "高",
-      "adoptionReason": "公式ニュースでコラボ / 発売予定 / X話題を確認。",
-      "missingData": "定価、成約価格、在庫復活、販売期間、相場価格、公式価格",
-      "sourceUrl": "https://gentei333.blog.fc2.com/",
+      "adoptionReason": "公式ニュースの内容確認が未完了。",
+      "missingData": "公式ページ確認、価格データ、取引量、相場価格、公式価格",
+      "sourceUrl": "https://error.fc2.com/blog3/",
       "startDate": "2026-12-02",
       "endDate": "2026-12-15",
       "retailPrice": null,
@@ -2045,9 +1524,9 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": null,
-      "historyHits": 263,
+      "historyHits": 264,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
       "scoreAxes": {
@@ -2058,461 +1537,22 @@
         "repeat": 20,
         "total": 85
       },
-      "learningMentions1y": 263,
+      "learningMentions1y": 264,
       "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.385Z",
-      "routeFinalUrl": "https://gentei333.blog.fc2.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.385Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://gentei333.blog.fc2.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10/26)",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-10-28",
-      "endDate": "2026-11-10",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 62,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "品薄注意報 (1)",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2010-08-07",
-      "endDate": "2010-08-20",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 184,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 184,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "タカラトミー ディズニー・ロルカナ ブースターパックハイペリアシティ BOX",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線4/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "公式導線、価格データ、相場価格、公式価格",
-      "sourceUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2398850&pid=884524679&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhbst-store%2F4904810093602.html",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 95,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 20,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 85
-      },
-      "learningMentions1y": 95,
-      "routeAlive": true,
       "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.604Z",
-      "routeFinalUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2398850&pid=884524679&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhbst-store%2F4904810093602.html",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:00.604Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2398850&pid=884524679&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhbst-store%2F4904810093602.html",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "フィギュア",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": 1500,
-      "retailPriceLabel": "公式価格 ¥1,500（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 186,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 80
-      },
-      "learningMentions1y": 168,
-      "routeAlive": false,
-      "routeUsable": false,
       "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
+      "routeCheckedAt": "2026-12-02T18:00:42.446Z",
+      "routeFinalUrl": "https://error.fc2.com/blog3/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
+        "usable": true,
+        "checkedAt": "2026-12-02T18:00:42.446Z",
         "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
+        "finalUrl": "https://error.fc2.com/blog3/",
         "summary": "接続未確認",
         "issues": [
-          "導線が汎用ページ",
           "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "ドラゴンボールZ 孫悟空 01 -限定復刻仕様版- 完成品フィギュア",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": 1500,
-      "retailPriceLabel": "公式価格 ¥1,500（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 169,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 80
-      },
-      "learningMentions1y": 158,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 62,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム いちろーがお届けする",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 95,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 62,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 62,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "フィギュア (401)",
-      "trend": "プレ値SNS監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 94,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "プレミアム由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "retailPrice": 1500,
-      "retailPriceLabel": "公式価格 ¥1,500（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 168,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 80
-      },
-      "learningMentions1y": 21,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.784Z",
-      "routeFinalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.784Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
         ]
       }
     },
@@ -2529,9 +1569,9 @@
       "confidence": "高",
       "adoptionReason": "公式ニュースの内容確認が未完了。",
       "missingData": "公式ページ確認、取引量、相場価格",
-      "sourceUrl": "http://spkey.blog114.fc2.com/",
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-13",
+      "sourceUrl": "https://error.fc2.com/blog3/",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-15",
       "retailPrice": 25300,
       "retailPriceLabel": "公式価格 ¥25,300（履歴補完）",
       "category": "unknown",
@@ -2540,278 +1580,11 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": "history-median",
-      "historyHits": 264,
+      "historyHits": 265,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "blog",
       "sourceReliability": "medium",
-      "scoreAxes": {
-        "speed": 18,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 98
-      },
-      "learningMentions1y": 264,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:00.570Z",
-      "routeFinalUrl": "http://spkey.blog114.fc2.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.570Z",
-        "sourceStatus": "200",
-        "finalUrl": "http://spkey.blog114.fc2.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "品薄完売ブログ しなかん！",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 93,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "retailPrice": 25300,
-      "retailPriceLabel": "公式価格 ¥25,300（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 184,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 80
-      },
-      "learningMentions1y": 184,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.280Z",
-      "routeFinalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.280Z",
-        "sourceStatus": "200",
-        "finalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじONLINE ★ HMV＆BOOKS限定グッズ ★ セブンネット限定特典 一括検索 ★ アニメイト・・・リラックマ ★ タワーレコード・・・RILAKKUMA 宝島チャンネル タン",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 73,
-      "priceData": "未取得",
-      "tradeVolume": "要確認",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復8/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 7,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-09-21T00:51:36.266Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 8,
-        "total": 53
-      },
-      "learningMentions1y": 0,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.280Z",
-      "routeFinalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.280Z",
-        "sourceStatus": "200",
-        "finalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじ Happyくじ サンリオ Sanrio #Tamagotchi #たまごっち #タマゴッチ ============================= 一番くじ サンリオ 当たり",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 73,
-      "priceData": "未取得",
-      "tradeVolume": "要確認",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復8/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 1,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-09-15T15:18:47.944Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 8,
-        "total": 53
-      },
-      "learningMentions1y": 1,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.280Z",
-      "routeFinalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.280Z",
-        "sourceStatus": "200",
-        "finalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋 / au PAY ヤフオク！",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 75,
-      "priceData": "未取得",
-      "tradeVolume": "要確認",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復8/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 10,
-      "historyRecentHits": 0,
-      "historyLastSeen": "2026-11-26T19:53:55.078Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 10,
-        "total": 55
-      },
-      "learningMentions1y": 7,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.280Z",
-      "routeFinalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.280Z",
-        "sourceStatus": "200",
-        "finalUrl": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "16時予約解禁!!バンダイ・メガハウスフィギュア!!",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 98,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": 1500,
-      "retailPriceLabel": "公式価格 ¥1,500（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 174,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
       "scoreAxes": {
         "speed": 20,
         "route": 20,
@@ -2820,899 +1593,21 @@
         "repeat": 20,
         "total": 98
       },
-      "learningMentions1y": 65,
+      "learningMentions1y": 265,
       "routeAlive": false,
-      "routeUsable": false,
+      "routeUsable": true,
       "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
+      "routeCheckedAt": "2026-12-02T18:00:42.446Z",
+      "routeFinalUrl": "https://error.fc2.com/blog3/",
       "routeVerification": {
         "status": "missing",
         "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
+        "usable": true,
+        "checkedAt": "2026-12-02T18:00:42.446Z",
         "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
+        "finalUrl": "https://error.fc2.com/blog3/",
         "summary": "接続未確認",
         "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ 仮面ライダーマイス＆仮面ライダーゼッツ",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 91,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 13,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 20,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 85
-      },
-      "learningMentions1y": 13,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ Tamagotchi ～夜空で発見！？12星座とたまごっち～",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 93,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 20,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 20,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 85
-      },
-      "learningMentions1y": 20,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ ペルソナ シリーズ30th ANNIVERSARY",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 20,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 85
-      },
-      "learningMentions1y": 7,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "サンリオ福袋&ヨド抽選締切間近",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 80,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復14/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://limited.yodobashi.com/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 3,
-      "historyRecentHits": 3,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 14,
-        "total": 59
-      },
-      "learningMentions1y": 3,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.576Z",
-      "routeFinalUrl": "https://limited.yodobashi.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:01.576Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://limited.yodobashi.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ ドラゴンボール Fantastic Adventure 3",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 87,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://limited.yodobashi.com/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 17,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 8,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.576Z",
-      "routeFinalUrl": "https://limited.yodobashi.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:01.576Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://limited.yodobashi.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "一番くじONLINE ★ プレミアムバンダイ ★ トイザらス ★ メガハウス ★ ホビーストック ★ ムービック通販 ★ アニメイト ★ タカラトミーモール ★ アキバ☆ソフマップ ★ 駿",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 75,
-      "priceData": "未取得",
-      "tradeVolume": "要確認",
-      "marginSignal": "速報性18/20 導線20/20 期間20/20 価格5/20 反復10/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://limited.yodobashi.com/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 8,
-      "historyRecentHits": 1,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 10,
-        "total": 55
-      },
-      "learningMentions1y": 1,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.576Z",
-      "routeFinalUrl": "https://limited.yodobashi.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:01.576Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://limited.yodobashi.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "DMM.com 抽選販売",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 97,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.dmm.com/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 21,
-      "historyRecentHits": 6,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 20,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 85
-      },
-      "learningMentions1y": 21,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.732Z",
-      "routeFinalUrl": "https://www.dmm.com/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:01.732Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.dmm.com/",
-        "summary": "接続 12/02 08:20",
-        "issues": [
-          "導線が汎用ページ"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ ゴジラ 怪獣乱舞-ゼロの鼓動-",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 87,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性12/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 42,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 65
-      },
-      "learningMentions1y": 34,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
-          "接続失敗 403"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ ペルソナ シリーズ30th ANNIVERSARY 』が販売開始となります",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://hb.afl.rakuten.co.jp/ichiba/10794ced.d336f8f4.10794cee.60f1ec23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhmvjapan%2F16238940%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjgweDgwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjAsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 7,
-      "routeAlive": false,
-      "routeUsable": true,
-      "routeStatus": "404",
-      "routeCheckedAt": "2026-12-02T08:20:02.413Z",
-      "routeFinalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:02.413Z",
-        "sourceStatus": "404",
-        "finalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-        "summary": "接続未確認",
-        "issues": [
-          "接続失敗 404"
-        ]
-      }
-    },
-    {
-      "name": "一番くじONLINE （ 販売先リンク ） その他",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 98,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://hb.afl.rakuten.co.jp/ichiba/10794ced.d336f8f4.10794cee.60f1ec23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhmvjapan%2F16238940%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjgweDgwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjAsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
-      "retailPrice": 8424,
-      "retailPriceLabel": "公式価格 ¥8,424（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 183,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 94
-      },
-      "learningMentions1y": 181,
-      "routeAlive": false,
-      "routeUsable": true,
-      "routeStatus": "404",
-      "routeCheckedAt": "2026-12-02T08:20:02.413Z",
-      "routeFinalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:02.413Z",
-        "sourceStatus": "404",
-        "finalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-        "summary": "接続未確認",
-        "issues": [
-          "接続失敗 404"
-        ]
-      }
-    },
-    {
-      "name": "一番くじ ペルソナ５ ザ・ロイヤル #女神転生 #アトラス #ペルソナ ============================= 一番くじ ペルソナ５ ザ・ロイヤル ★ 一番くじ ペルソ",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://hb.afl.rakuten.co.jp/ichiba/10794ced.d336f8f4.10794cee.60f1ec23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhmvjapan%2F16238940%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjgweDgwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjAsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 7,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 7,
-      "routeAlive": false,
-      "routeUsable": true,
-      "routeStatus": "404",
-      "routeCheckedAt": "2026-12-02T08:20:02.413Z",
-      "routeFinalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:02.413Z",
-        "sourceStatus": "404",
-        "finalUrl": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-        "summary": "接続未確認",
-        "issues": [
-          "接続失敗 404"
-        ]
-      }
-    },
-    {
-      "name": "スクエニ“ドラクエ”新作くじ＆限定コラボグッズほか!!",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 8,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 8,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.593Z",
-      "routeFinalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.593Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじONLINE 一番くじ 『ペルソナ』シリーズ 一番くじ NieR:Automata Ver1.1a ジェラートピケ ドラクエ初コラボ ・ GELATO PIQUE encounte",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 15,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 8,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.593Z",
-      "routeFinalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.593Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考： 一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon（アマゾン）一括検索",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 92,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 23,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 16,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.593Z",
-      "routeFinalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.593Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "一番くじ 11月2週 / 1週 / 10月5週 ほか その他",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 89,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性20/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "高",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "価格データ、相場価格、公式価格",
-      "sourceUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "retailPrice": null,
-      "retailPriceLabel": null,
-      "retailPriceSource": null,
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 8,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 14,
-        "route": 20,
-        "period": 20,
-        "price": 5,
-        "repeat": 20,
-        "total": 79
-      },
-      "learningMentions1y": 8,
-      "routeAlive": true,
-      "routeUsable": true,
-      "routeStatus": "200",
-      "routeCheckedAt": "2026-12-02T08:20:01.593Z",
-      "routeFinalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "routeVerification": {
-        "status": "verified",
-        "alive": true,
-        "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.593Z",
-        "sourceStatus": "200",
-        "finalUrl": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-        "summary": "接続 12/02 08:20",
-        "issues": []
-      }
-    },
-    {
-      "name": "フィギュア (1350)",
-      "trend": "しなかん 品薄完売監視",
-      "stage": "追加候補",
-      "stageKind": "candidate",
-      "genreScore": 82,
-      "priceData": "未取得",
-      "tradeVolume": "上昇",
-      "marginSignal": "速報性12/20 導線20/20 期間20/20 価格5/20 反復20/20",
-      "reason": "ブログ抽出の最新記事から商品名を抽出。導線と価格を照合して昇格判定。",
-      "confidence": "中",
-      "adoptionReason": "品薄完売ブログ　しなかん！由来 / 記事抽出",
-      "missingData": "相場価格",
-      "sourceUrl": "https://www.amiami.jp/",
-      "retailPrice": 1500,
-      "retailPriceLabel": "公式価格 ¥1,500（履歴補完）",
-      "retailPriceSource": "history-median",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "sourceChannel": "blog",
-      "sourceReliability": "medium",
-      "marketPrice": null,
-      "marketPriceLabel": null,
-      "marketPriceSource": null,
-      "marketObservedAt": null,
-      "historyHits": 168,
-      "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
-      "scoreAxes": {
-        "speed": 0,
-        "route": 20,
-        "period": 20,
-        "price": 20,
-        "repeat": 20,
-        "total": 80
-      },
-      "learningMentions1y": 0,
-      "routeAlive": false,
-      "routeUsable": false,
-      "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:00.584Z",
-      "routeFinalUrl": "https://www.amiami.jp/",
-      "routeVerification": {
-        "status": "missing",
-        "alive": false,
-        "usable": false,
-        "checkedAt": "2026-12-02T08:20:00.584Z",
-        "sourceStatus": "403",
-        "finalUrl": "https://www.amiami.jp/",
-        "summary": "接続未確認",
-        "issues": [
-          "導線が汎用ページ",
           "接続失敗 403"
         ]
       }
@@ -3741,9 +1636,9 @@
       "marketPriceSource": null,
       "marketObservedAt": null,
       "retailPriceSource": null,
-      "historyHits": 258,
+      "historyHits": 259,
       "historyRecentHits": 7,
-      "historyLastSeen": "2026-12-01T11:30:21.617Z",
+      "historyLastSeen": "2026-12-02T08:19:07.915Z",
       "sourceChannel": "sns",
       "sourceReliability": "medium",
       "scoreAxes": {
@@ -3754,17 +1649,17 @@
         "repeat": 20,
         "total": 85
       },
-      "learningMentions1y": 258,
+      "learningMentions1y": 259,
       "routeAlive": false,
       "routeUsable": true,
       "routeStatus": "403",
-      "routeCheckedAt": "2026-12-02T08:20:01.364Z",
+      "routeCheckedAt": "2026-12-02T18:00:42.465Z",
       "routeFinalUrl": "https://x.com/KanaeKanri20674?lang=ja",
       "routeVerification": {
         "status": "missing",
         "alive": false,
         "usable": true,
-        "checkedAt": "2026-12-02T08:20:01.364Z",
+        "checkedAt": "2026-12-02T18:00:42.465Z",
         "sourceStatus": "403",
         "finalUrl": "https://x.com/KanaeKanri20674?lang=ja",
         "summary": "接続未確認",
@@ -4212,7 +2107,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.294Z",
+            "checkedAt": "2026-12-02T18:00:16.441Z",
             "sourceStatus": "403",
             "finalUrl": "https://x.com/YS_SHINJYUKU",
             "summary": "終了日あり / 常時/再販枠",
@@ -4237,7 +2132,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4262,7 +2157,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4320,7 +2215,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4345,7 +2240,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4370,7 +2265,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4428,7 +2323,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4453,7 +2348,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4511,7 +2406,7 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.438Z",
+            "checkedAt": "2026-12-02T18:00:16.590Z",
             "sourceStatus": "403",
             "finalUrl": "https://dorasuta.membercard.jp/lottery",
             "summary": "終了日あり / 常時/再販枠",
@@ -4533,10 +2428,10 @@
             "status": "verified",
             "label": "応募欄確認済み",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.659Z",
+            "checkedAt": "2026-12-02T18:00:16.805Z",
             "sourceStatus": "200",
             "finalUrl": "https://nyuka-now.com/archives/156404",
-            "summary": "接続 12/02 08:19 / 終了日あり / 常時/再販枠",
+            "summary": "接続 12/02 18:00 / 終了日あり / 常時/再販枠",
             "issues": []
           }
         }
@@ -4588,10 +2483,10 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.966Z",
+            "checkedAt": "2026-12-02T18:00:17.145Z",
             "sourceStatus": "200",
             "finalUrl": "https://snkrdunk.com/articles/30254/",
-            "summary": "接続 12/02 08:19 / 終了日あり / 常時/再販枠",
+            "summary": "接続 12/02 18:00 / 終了日あり / 常時/再販枠",
             "issues": [
               "応募直リンクではない"
             ]
@@ -4610,10 +2505,10 @@
             "status": "review",
             "label": "要目視確認",
             "ended": false,
-            "checkedAt": "2026-12-02T08:19:33.966Z",
+            "checkedAt": "2026-12-02T18:00:17.145Z",
             "sourceStatus": "200",
             "finalUrl": "https://snkrdunk.com/articles/30254/",
-            "summary": "接続 12/02 08:19 / 終了日あり / 常時/再販枠",
+            "summary": "接続 12/02 18:00 / 終了日あり / 常時/再販枠",
             "issues": [
               "応募直リンクではない"
             ]
@@ -4632,7 +2527,7 @@
       "url": "https://x.com/YS_SHINJYUKU",
       "title": "Just a moment...",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:33.294Z"
+      "fetchedAt": "2026-12-02T18:00:16.441Z"
     },
     {
       "id": "route:https://dorasuta.membercard.jp/lottery",
@@ -4641,7 +2536,7 @@
       "url": "https://dorasuta.membercard.jp/lottery",
       "title": "Just a moment...",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:33.438Z"
+      "fetchedAt": "2026-12-02T18:00:16.590Z"
     },
     {
       "id": "route:https://nyuka-now.com/archives/156404",
@@ -4650,7 +2545,7 @@
       "url": "https://nyuka-now.com/archives/156404",
       "title": "【2026年12月2日更新】ポケモンカード ニンジャスピナーの抽選予約・先着販売・在庫あり・再販入荷情報まとめ│入荷Now",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:33.659Z"
+      "fetchedAt": "2026-12-02T18:00:16.805Z"
     },
     {
       "id": "route:https://snkrdunk.com/articles/30254/",
@@ -4659,7 +2554,7 @@
       "url": "https://snkrdunk.com/articles/30254/",
       "title": "【ポケカ】インフェルノXの再販はいつ？再販入荷情報まとめ【10/2更新】 | スニーカーダンク",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:33.966Z"
+      "fetchedAt": "2026-12-02T18:00:17.145Z"
     }
   ],
   "archivedConcreteTrends": [
@@ -4668,6 +2563,13 @@
       "source": "公式",
       "startDate": "2026-05-27",
       "endDate": "2026-06-25",
+      "reason": "急上昇表示条件外（開始まで7日未満）"
+    },
+    {
+      "keyword": "DMM通販 プレミアホビー商品抽選販売",
+      "source": "公式",
+      "startDate": "2025-09-04",
+      "endDate": "2025-10-03",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
@@ -4706,45 +2608,38 @@
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
-      "keyword": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック 覚醒の鼓動",
-      "source": "転売LABO",
-      "startDate": "2022-05-10",
-      "endDate": "2022-05-13",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
       "keyword": "ポケモンカードゲーム MEG… 次の記事",
       "source": "転売LABO",
-      "startDate": "2021-01-24",
-      "endDate": "2023-12-18",
+      "startDate": "2023-01-06",
+      "endDate": "2024-04-11",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
       "source": "転売LABO",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック",
       "source": "転売LABO",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
       "keyword": "ポケモンカードゲームMEGAシリーズの拡張パックです",
       "source": "転売LABO",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
       "keyword": "ポケモンカードゲーム",
       "source": "転売LABO",
-      "startDate": "2022-02-12",
-      "endDate": "2023-09-22",
+      "startDate": "2022-12-02",
+      "endDate": "2023-04-23",
       "reason": "急上昇表示条件外（開始まで7日未満）"
     },
     {
@@ -4781,188 +2676,6 @@
       "startDate": "2026-08-03",
       "endDate": "2026-08-22",
       "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10/26)",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-28",
-      "endDate": "2026-11-10",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "タカラトミー ディズニー・ロルカナ ブースターパックハイペリアシティ BOX",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "フィギュア",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "ドラゴンボールZ 孫悟空 01 -限定復刻仕様版- 完成品フィギュア",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム いちろーがお届けする",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-08",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "フィギュア (401)",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22",
-      "endDate": "2025-12-04",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじONLINE ★ HMV＆BOOKS限定グッズ ★ セブンネット限定特典 一括検索 ★ アニメイト・・・リラックマ ★ タワーレコード・・・RILAKKUMA 宝島チャンネル タン",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ Happyくじ サンリオ Sanrio #Tamagotchi #たまごっち #タマゴッチ ============================= 一番くじ サンリオ 当たり",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋 / au PAY ヤフオク！",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2026-11-19",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "16時予約解禁!!バンダイ・メガハウスフィギュア!!",
-      "source": "しなかん",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ 仮面ライダーマイス＆仮面ライダーゼッツ",
-      "source": "しなかん",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ Tamagotchi ～夜空で発見！？12星座とたまごっち～",
-      "source": "しなかん",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY",
-      "source": "しなかん",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-14",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "サンリオ福袋&ヨド抽選締切間近",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ドラゴンボール Fantastic Adventure 3",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじONLINE ★ プレミアムバンダイ ★ トイザらス ★ メガハウス ★ ホビーストック ★ ムービック通販 ★ アニメイト ★ タカラトミーモール ★ アキバ☆ソフマップ ★ 駿",
-      "source": "しなかん",
-      "startDate": "2025-11-20",
-      "endDate": "2025-12-21",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "DMM.com 抽選販売",
-      "source": "しなかん",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "フィギュア",
-      "source": "しなかん",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ゴジラ 怪獣乱舞-ゼロの鼓動-",
-      "source": "しなかん",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY 』が販売開始となります",
-      "source": "しなかん",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじONLINE （ 販売先リンク ） その他",
-      "source": "しなかん",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ペルソナ５ ザ・ロイヤル #女神転生 #アトラス #ペルソナ ============================= 一番くじ ペルソナ５ ザ・ロイヤル ★ 一番くじ ペルソ",
-      "source": "しなかん",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-01",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考： 一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon（アマゾン）一括検索",
-      "source": "しなかん",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "一番くじ 11月2週 / 1週 / 10月5週 ほか その他",
-      "source": "しなかん",
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-11",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
-    },
-    {
-      "keyword": "フィギュア (1350)",
-      "source": "しなかん",
-      "startDate": "2026-10-05",
-      "endDate": "2026-11-02",
-      "reason": "急上昇表示条件外（開始まで7日未満）"
     }
   ],
   "trendCollectionPool": [
@@ -4976,7 +2689,7 @@
       "keyword": "DMM通販 プレミアホビー商品抽選販売",
       "type": "specific",
       "source": "公式",
-      "startDate": "2027-01-30"
+      "startDate": "2025-09-04"
     },
     {
       "keyword": "プレミアムバンダイ限定 S.H.Figuarts",
@@ -5039,40 +2752,34 @@
       "startDate": "2026-11-23"
     },
     {
-      "keyword": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック 覚醒の鼓動",
-      "type": "specific",
-      "source": "転売LABO",
-      "startDate": "2022-05-10"
-    },
-    {
       "keyword": "ポケモンカードゲーム MEG… 次の記事",
       "type": "specific",
       "source": "転売LABO",
-      "startDate": "2021-01-24"
+      "startDate": "2023-01-06"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
       "type": "specific",
       "source": "転売LABO",
-      "startDate": "2022-02-12"
+      "startDate": "2022-12-02"
     },
     {
       "keyword": "ポケモンカードゲーム MEGA 拡張パック",
       "type": "specific",
       "source": "転売LABO",
-      "startDate": "2022-02-12"
+      "startDate": "2022-12-02"
     },
     {
       "keyword": "ポケモンカードゲームMEGAシリーズの拡張パックです",
       "type": "specific",
       "source": "転売LABO",
-      "startDate": "2022-02-12"
+      "startDate": "2022-12-02"
     },
     {
       "keyword": "ポケモンカードゲーム",
       "type": "specific",
       "source": "転売LABO",
-      "startDate": "2022-02-12"
+      "startDate": "2022-12-02"
     },
     {
       "keyword": "ポケカ",
@@ -5117,238 +2824,10 @@
       "startDate": "2026-12-02"
     },
     {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10/26)",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-28"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10",
-      "type": "broad",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-28"
-    },
-    {
-      "keyword": "品薄注意報 (1)",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2010-08-07"
-    },
-    {
-      "keyword": "タカラトミー ディズニー・ロルカナ ブースターパックハイペリアシティ BOX",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-12-02"
-    },
-    {
-      "keyword": "フィギュア",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22"
-    },
-    {
-      "keyword": "ドラゴンボールZ 孫悟空 01 -限定復刻仕様版- 完成品フィギュア",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22"
-    },
-    {
-      "keyword": "ドラゴンボールZ 孫悟空 01",
-      "type": "broad",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-26"
-    },
-    {
-      "keyword": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム いちろーがお届けする",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2026-10-26"
-    },
-    {
-      "keyword": "フィギュア (401)",
-      "type": "specific",
-      "source": "3度の飯よりプレミアム",
-      "startDate": "2025-11-22"
-    },
-    {
       "keyword": "しなかん 品薄完売監視",
       "type": "specific",
       "source": "公式",
-      "startDate": "2026-11-30"
-    },
-    {
-      "keyword": "品薄完売ブログ しなかん！",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじONLINE ★ HMV＆BOOKS限定グッズ ★ セブンネット限定特典 一括検索 ★ アニメイト・・・リラックマ ★ タワーレコード・・・RILAKKUMA 宝島チャンネル タン",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじ Happyくじ サンリオ Sanrio #Tamagotchi #たまごっち #タマゴッチ ============================= 一番くじ サンリオ 当たり",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋 / au PAY ヤフオク！",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "16時予約解禁!!バンダイ・メガハウスフィギュア!!",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-12-01"
-    },
-    {
-      "keyword": "一番くじ 仮面ライダーマイス＆仮面ライダーゼッツ",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-12-01"
-    },
-    {
-      "keyword": "一番くじ Tamagotchi ～夜空で発見！？12星座とたまごっち～",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-12-01"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-12-01"
-    },
-    {
-      "keyword": "サンリオ福袋&ヨド抽選締切間近",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじ ドラゴンボール Fantastic Adventure 3",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "一番くじONLINE ★ プレミアムバンダイ ★ トイザらス ★ メガハウス ★ ホビーストック ★ ムービック通販 ★ アニメイト ★ タカラトミーモール ★ アキバ☆ソフマップ ★ 駿",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2025-11-20"
-    },
-    {
-      "keyword": "DMM.com 抽選販売",
-      "type": "specific",
-      "source": "しなかん",
       "startDate": "2026-12-02"
-    },
-    {
-      "keyword": "フィギュア",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-10-05"
-    },
-    {
-      "keyword": "一番くじ ゴジラ 怪獣乱舞-ゼロの鼓動-",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-10-05"
-    },
-    {
-      "keyword": "一番くじ ゴジラ 怪獣乱舞",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2026-10-05"
-    },
-    {
-      "keyword": "一番くじ ペルソナ シリーズ30th ANNIVERSARY 』が販売開始となります",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじONLINE （ 販売先リンク ） その他",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじONLINE  その他",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじ ペルソナ５ ザ・ロイヤル #女神転生 #アトラス #ペルソナ ============================= 一番くじ ペルソナ５ ザ・ロイヤル ★ 一番くじ ペルソ",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "スクエニ“ドラクエ”新作くじ＆限定コラボグッズほか!!",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじONLINE 一番くじ 『ペルソナ』シリーズ 一番くじ NieR:Automata Ver1.1a ジェラートピケ ドラクエ初コラボ ・ GELATO PIQUE encounte",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじONLINE 一番くじ 『ペルソナ』シリーズ 一番くじ NieR",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考： 一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon（アマゾン）一括検索",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじ 11月2週 / 1週 / 10月5週 ほか その他",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "一番くじ 11月2週",
-      "type": "broad",
-      "source": "しなかん",
-      "startDate": "2026-11-28"
-    },
-    {
-      "keyword": "フィギュア (1350)",
-      "type": "specific",
-      "source": "しなかん",
-      "startDate": "2026-10-05"
     },
     {
       "keyword": "転売ヤーかなえ 品薄監視",
@@ -5361,13 +2840,13 @@
     {
       "key": "ドラゴンクエストメタリックモンスターズギャラリースライムロトブルーバージョン",
       "name": "ドラゴンクエスト メタリックモンスターズギャラリー スライム ロトブルーバージョン",
-      "mentions": 274,
-      "periodFillRate": 0.9306569343065694,
+      "mentions": 275,
+      "periodFillRate": 0.9309090909090909,
       "routeFillRate": 1,
       "retailMedian": 1980,
       "marketMedian": 3280,
       "firstSeen": "2026-05-29T05:25:38.009Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじワンピースエルバフ編giantbashvol1vol2",
@@ -5460,90 +2939,90 @@
     {
       "key": "gshockcocacolaga2100cc3ajr",
       "name": "G-SHOCK × Coca-Cola GA-2100CC-3AJR",
-      "mentions": 272,
-      "periodFillRate": 0.9375,
+      "mentions": 273,
+      "periodFillRate": 0.9377289377289377,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": 19554,
       "firstSeen": "2026-05-29T05:40:54.156Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンクエストメタリックモンスターズギャラリーバトルはぐれメタル",
       "name": "ドラゴンクエスト メタリックモンスターズギャラリーバトル はぐれメタル",
-      "mentions": 269,
-      "periodFillRate": 0.9479553903345725,
+      "mentions": 270,
+      "periodFillRate": 0.9481481481481482,
       "routeFillRate": 1,
       "retailMedian": 2860,
       "marketMedian": 4580,
       "firstSeen": "2026-05-30T06:49:39.994Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンクエストメタリックモンスターズギャラリーキングスライムロトブルー系",
       "name": "ドラゴンクエスト メタリックモンスターズギャラリー キングスライム ロトブルー系",
-      "mentions": 269,
-      "periodFillRate": 0.9479553903345725,
+      "mentions": 270,
+      "periodFillRate": 0.9481481481481482,
       "routeFillRate": 1,
       "retailMedian": 2530,
       "marketMedian": null,
       "firstSeen": "2026-05-30T06:49:39.994Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲーム限定デッキシールドプレイマット",
       "name": "ポケモンカードゲーム 限定デッキシールド・プレイマット",
-      "mentions": 269,
-      "periodFillRate": 0.9479553903345725,
+      "mentions": 270,
+      "periodFillRate": 0.9481481481481482,
       "routeFillRate": 1,
       "retailMedian": 770,
       "marketMedian": 19554,
       "firstSeen": "2026-05-30T06:49:39.994Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "garrackonepieceスマートウォッチシャンクスモデル",
       "name": "GARRACK ONE PIECE スマートウォッチ シャンクスモデル",
-      "mentions": 269,
-      "periodFillRate": 0.9479553903345725,
+      "mentions": 270,
+      "periodFillRate": 0.9481481481481482,
       "routeFillRate": 1,
       "retailMedian": 12980,
       "marketMedian": 19554,
       "firstSeen": "2026-05-30T06:49:39.994Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "garrackonepieceスマートウォッチルフィモデル",
       "name": "GARRACK ONE PIECE スマートウォッチ ルフィモデル",
-      "mentions": 269,
-      "periodFillRate": 0.9479553903345725,
+      "mentions": 270,
+      "periodFillRate": 0.9481481481481482,
       "routeFillRate": 1,
       "retailMedian": 12980,
       "marketMedian": 19554,
       "firstSeen": "2026-05-30T06:49:39.994Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "転売はかせ転売labo品薄完売ウォッチ",
       "name": "転売はかせ＠転売LABO 品薄完売ウォッチ",
-      "mentions": 265,
-      "periodFillRate": 0.9622641509433962,
+      "mentions": 266,
+      "periodFillRate": 0.9624060150375939,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-05-30T11:35:41.944Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "えみのせどり部屋品薄ウォッチ",
       "name": "えみのせどり部屋 品薄ウォッチ",
-      "mentions": 264,
-      "periodFillRate": 0.9659090909090909,
+      "mentions": 265,
+      "periodFillRate": 0.9660377358490566,
       "routeFillRate": 1,
       "retailMedian": 33000,
       "marketMedian": null,
       "firstSeen": "2026-05-30T11:38:40.833Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "3度の飯よりプレミアム監視",
@@ -5559,35 +3038,35 @@
     {
       "key": "しなかん品薄完売ウォッチ",
       "name": "しなかん 品薄完売ウォッチ",
-      "mentions": 264,
-      "periodFillRate": 0.9659090909090909,
+      "mentions": 265,
+      "periodFillRate": 0.9660377358490566,
       "routeFillRate": 1,
       "retailMedian": 25300,
       "marketMedian": null,
       "firstSeen": "2026-05-30T11:38:40.833Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "3度の飯よりプレミアム完売ウォッチ",
       "name": "3度の飯よりプレミアム 完売ウォッチ",
-      "mentions": 263,
-      "periodFillRate": 0.9695817490494296,
+      "mentions": 264,
+      "periodFillRate": 0.9696969696969697,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-05-30T11:39:50.495Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "転売ヤーかなえ品薄ウォッチ",
       "name": "転売ヤーかなえ 品薄ウォッチ",
-      "mentions": 258,
-      "periodFillRate": 0.9883720930232558,
+      "mentions": 259,
+      "periodFillRate": 0.9884169884169884,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-05-30T11:54:23.801Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "フィギュアプラモデル",
@@ -5955,13 +3434,13 @@
     {
       "key": "ポケモンカードゲームmega拡張パック",
       "name": "ポケモンカードゲーム MEGA 拡張パック",
-      "mentions": 218,
+      "mentions": 219,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 200,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカード転売のやり方とは",
@@ -6021,13 +3500,13 @@
     {
       "key": "ポケモンカードゲームハイクラスパック",
       "name": "ポケモンカードゲーム ハイクラスパック",
-      "mentions": 218,
+      "mentions": 219,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 5500,
       "marketMedian": 19554,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームmegaハイクラスパック",
@@ -6087,13 +3566,13 @@
     {
       "key": "ポケカ",
       "name": "ポケカ",
-      "mentions": 218,
+      "mentions": 219,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 200,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームスカーレットampバイオレット拡張パック",
@@ -6109,13 +3588,13 @@
     {
       "key": "品薄注意報1",
       "name": "品薄注意報 (1)",
-      "mentions": 184,
+      "mentions": 185,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームmega拡張パックムニキスゼロbox",
@@ -6175,13 +3654,13 @@
     {
       "key": "ドラゴンボールz孫悟空01限定復刻仕様版完成品フィギュア",
       "name": "ドラゴンボールZ 孫悟空 01 -限定復刻仕様版- 完成品フィギュア",
-      "mentions": 158,
+      "mentions": 159,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 1500,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールdragonball全42巻セットdoublecoverbox0427三度の飯よりプレミアム",
@@ -6230,13 +3709,13 @@
     {
       "key": "品薄完売ブログしなかん",
       "name": "品薄完売ブログ しなかん！",
-      "mentions": 184,
+      "mentions": 185,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 25300,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじonlineセブンネットショッピング一括amazonアマゾン一括検索コラボ各種hmvbooks限定グッズセブンネット限定グッズ一番くじonl",
@@ -6274,13 +3753,13 @@
     {
       "key": "16時予約解禁バンダイメガハウスフィギュア",
       "name": "16時予約解禁!!バンダイ・メガハウスフィギュア!!",
-      "mentions": 65,
+      "mentions": 66,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 1500,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじお文具といっしょいっぱいたべたいな",
@@ -6351,13 +3830,13 @@
     {
       "key": "フィギュア",
       "name": "フィギュア",
-      "mentions": 168,
+      "mentions": 169,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 1500,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじ歌川一門",
@@ -6417,13 +3896,13 @@
     {
       "key": "一番くじonline販売先リンクその他",
       "name": "一番くじONLINE （販売先リンク） その他",
-      "mentions": 181,
+      "mentions": 182,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 8424,
       "marketMedian": null,
       "firstSeen": "2026-06-01T14:26:40.325Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじアイカツ一番くじaikatsuアイカツ一番くじアイカツ一番くじアイカツhappy7",
@@ -6582,13 +4061,13 @@
     {
       "key": "ワンピースースースカードゲーム決戦の刻",
       "name": "ワンピースースースカードゲーム 決戦の刻",
-      "mentions": 216,
+      "mentions": 217,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 990,
       "marketMedian": null,
       "firstSeen": "2026-06-02T01:34:59.037Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ワンピースースースカードゲームのブースターパック第16弾",
@@ -7088,13 +4567,13 @@
     {
       "key": "ドラゴンボールスーパーカードゲームフュージョンワールドブースターパック覚醒の鼓動",
       "name": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック 覚醒の鼓動",
-      "mentions": 15,
+      "mentions": 16,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 396000,
       "marketMedian": null,
       "firstSeen": "2026-06-07T00:03:41.703Z",
-      "lastSeen": "2026-11-23T03:30:58.252Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームスカーレットバイオレットロケット団の栄光アタッシュケースセットこの記事を書いた人転売博士在籍メンバー数900人を超える転売情報コミュニティ",
@@ -7242,13 +4721,13 @@
     {
       "key": "ポケモンカードゲーム",
       "name": "ポケモンカードゲーム",
-      "mentions": 63,
+      "mentions": 64,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 6000,
       "marketMedian": 19554,
       "firstSeen": "2026-07-05T12:07:12.362Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "アズールレーンラフィーiiうとうとビジーデーver17完成品フィギュア",
@@ -7891,13 +5370,13 @@
     {
       "key": "一番くじふくびき所予約ドラクエドラゴンクエストふくびき所スペシャル参考一番くじonlineyahooショッピング楽天市場販売状況amazonアマゾン一括検索",
       "name": "一番くじ ふくびき所 予約 ★ ドラクエ ドラゴンクエスト ふくびき所スペシャル 参考： 一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon（アマゾン）一括検索",
-      "mentions": 16,
+      "mentions": 17,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-08-01T11:53:16.405Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじミニオンズモンスターズ",
@@ -7990,13 +5469,13 @@
     {
       "key": "ワンピースースースカード",
       "name": "ワンピースースースカード",
-      "mentions": 172,
+      "mentions": 173,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 990,
       "marketMedian": null,
       "firstSeen": "2026-08-04T00:08:17.663Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ワンピースースースカードの周年記念セットは発売後に値上がりしやすく",
@@ -9090,13 +6569,13 @@
     {
       "key": "dmmcom抽選販売",
       "name": "DMM.com 抽選販売",
-      "mentions": 21,
+      "mentions": 22,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-09-06T13:50:39.426Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームスカーレットバイオレット拡張パック古代の咆哮未来の一閃resalelab利用規約",
@@ -9123,13 +6602,13 @@
     {
       "key": "一番くじonlineyahooショッピング楽天市場販売状況amazonアマゾン一括検索駿河屋aupayヤフオク",
       "name": "一番くじONLINE Yahoo!ショッピング 楽天市場販売状況 Amazon(アマゾン)一括検索 駿河屋 / au PAY ヤフオク！",
-      "mentions": 7,
+      "mentions": 8,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 7400,
       "marketMedian": null,
       "firstSeen": "2026-09-08T14:48:09.752Z",
-      "lastSeen": "2026-11-26T19:53:55.078Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじonlinehmvローソンおさるのジョージオリジナルグッズloftロフトネットおさるのジョージセブンネット限定グッズコラボ各種hmvbo",
@@ -9354,13 +6833,13 @@
     {
       "key": "一番くじhappyくじサンリオsanriotamagotchiたまごっちタマゴッチ一番くじサンリオ当たり",
       "name": "一番くじ Happyくじ サンリオ Sanrio #Tamagotchi #たまごっち #タマゴッチ ============================= 一番くじ サンリオ 当たり",
-      "mentions": 1,
+      "mentions": 2,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-09-15T15:18:47.944Z",
-      "lastSeen": "2026-09-15T15:18:47.944Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじ僕のヒーローアカデミア最高のヒーローになるまでの物語2026年09月14日月17001回790円税込一番くじ崩壊スターレイルvol32026年0",
@@ -9860,13 +7339,13 @@
     {
       "key": "タカラトミーディズニーロルカナブースターパックハイペリアシティbox",
       "name": "タカラトミー ディズニー・ロルカナ ブースターパックハイペリアシティ BOX",
-      "mentions": 95,
+      "mentions": 96,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-09-30T16:31:59.849Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールスーパーカードゲームフュージョンワールドブースターパックbrightnessofhopefb11前の記事",
@@ -10487,35 +7966,35 @@
     {
       "key": "ドラゴンボールスーパーダイバーズ2ndanniversarysuperguide1026",
       "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE (10/26)",
-      "mentions": 62,
+      "mentions": 63,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-10-26T00:59:19.626Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールスーパーダイバーズ2ndanniversarysuperguide三度の飯よりプレミアム",
       "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム",
-      "mentions": 62,
+      "mentions": 63,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-10-26T00:59:19.626Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールスーパーダイバーズ2ndanniversarysuperguide三度の飯よりプレミアムいちろーがお届けする",
       "name": "ドラゴンボールスーパーダイバーズ 2nd ANNIVERSARY SUPER GUIDE 三度の飯よりプレミアム いちろーがお届けする",
-      "mentions": 62,
+      "mentions": 63,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-10-26T00:59:19.626Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールスーパーダイバーズ2ndanniversarysuperguide1026三度の飯よりプレミアム",
@@ -10773,13 +8252,13 @@
     {
       "key": "ポケモンカードゲームmega拡張パックハドウシーカー",
       "name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
-      "mentions": 56,
+      "mentions": 57,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 6000,
       "marketMedian": null,
       "firstSeen": "2026-11-03T18:06:59.404Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームmega拡張パックハドウシーカーが1127金に発売されます",
@@ -10806,13 +8285,13 @@
     {
       "key": "ポケモンカードゲームmega拡張パックハドウシーカー2026年6月28日",
       "name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 2026年6月28日",
-      "mentions": 56,
+      "mentions": 57,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 6000,
       "marketMedian": null,
       "firstSeen": "2026-11-03T18:06:59.404Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ポケモンカードゲームソードシールド強化拡張パックイーブイヒーローズbox",
@@ -10949,13 +8428,13 @@
     {
       "key": "ポケモンカードゲームmegaシリーズの拡張パックです",
       "name": "ポケモンカードゲームMEGAシリーズの拡張パックです",
-      "mentions": 46,
+      "mentions": 47,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 6000,
       "marketMedian": 19554,
       "firstSeen": "2026-11-08T16:48:22.345Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "ドラゴンボールスーパーカードゲームフュージョンワールドブースターパック覚醒の鼓動前の記事",
@@ -10993,13 +8472,13 @@
     {
       "key": "ポケモンカードゲームmeg次の記事",
       "name": "ポケモンカードゲーム MEG… 次の記事",
-      "mentions": 39,
+      "mentions": 40,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 9500,
       "marketMedian": 19554,
       "firstSeen": "2026-11-11T18:10:07.261Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじhololiveflowglow",
@@ -11048,13 +8527,13 @@
     {
       "key": "一番くじゴジラ怪獣乱舞ゼロの鼓動",
       "name": "一番くじ ゴジラ 怪獣乱舞-ゼロの鼓動-",
-      "mentions": 34,
+      "mentions": 35,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-12T03:37:22.971Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじゴジラ怪獣乱舞ゼロの鼓動が販売開始となります",
@@ -11224,13 +8703,13 @@
     {
       "key": "フィギュア401",
       "name": "フィギュア (401)",
-      "mentions": 21,
+      "mentions": 22,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": 1500,
       "marketMedian": null,
       "firstSeen": "2026-11-19T19:12:54.593Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじにゃんこ大戦争みんなでペリペリするにゃ",
@@ -11257,13 +8736,13 @@
     {
       "key": "一番くじtamagotchi夜空で発見12星座とたまごっち",
       "name": "一番くじ Tamagotchi ～夜空で発見！？12星座とたまごっち～",
-      "mentions": 20,
+      "mentions": 21,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-20T03:52:57.026Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじtamagotchi夜空で発見12星座とたまごっちが販売開始となります",
@@ -11323,13 +8802,13 @@
     {
       "key": "一番くじ仮面ライダーマイス仮面ライダーゼッツ",
       "name": "一番くじ 仮面ライダーマイス＆仮面ライダーゼッツ",
-      "mentions": 13,
+      "mentions": 14,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-25T05:14:48.941Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじ仮面ライダーマイス仮面ライダーゼッツが販売開始となります",
@@ -11389,46 +8868,46 @@
     {
       "key": "一番くじonline一番くじペルソナシリーズ一番くじnierautomataver11aジェラートピケドラクエ初コラボgelatopiqueencounte",
       "name": "一番くじONLINE 一番くじ 『ペルソナ』シリーズ 一番くじ NieR:Automata Ver1.1a ジェラートピケ ドラクエ初コラボ ・ GELATO PIQUE encounte",
-      "mentions": 8,
+      "mentions": 9,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-27T19:42:36.679Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじ11月2週1週10月5週ほかその他",
       "name": "一番くじ 11月2週 / 1週 / 10月5週 ほか その他",
-      "mentions": 8,
+      "mentions": 9,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-27T19:42:36.679Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじドラゴンボールfantasticadventure3",
       "name": "一番くじ ドラゴンボール Fantastic Adventure 3",
-      "mentions": 8,
+      "mentions": 9,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-27T19:42:36.679Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "スクエニドラクエ新作くじ限定コラボグッズほか",
       "name": "スクエニ“ドラクエ”新作くじ＆限定コラボグッズほか!!",
-      "mentions": 8,
+      "mentions": 9,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-27T19:42:36.679Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじドラゴンボールfantasticadventure3が販売開始となります",
@@ -11455,57 +8934,79 @@
     {
       "key": "一番くじペルソナシリーズ30thanniversary",
       "name": "一番くじ ペルソナ シリーズ30th ANNIVERSARY",
-      "mentions": 7,
+      "mentions": 8,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-28T04:33:00.781Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじペルソナシリーズ30thanniversaryが販売開始となります",
       "name": "一番くじ ペルソナ シリーズ30th ANNIVERSARY 』が販売開始となります",
-      "mentions": 7,
+      "mentions": 8,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-28T04:33:00.781Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじペルソナ５ザロイヤル女神転生アトラスペルソナ一番くじペルソナ５ザロイヤル一番くじペルソ",
       "name": "一番くじ ペルソナ５ ザ・ロイヤル #女神転生 #アトラス #ペルソナ ============================= 一番くじ ペルソナ５ ザ・ロイヤル ★ 一番くじ ペルソ",
-      "mentions": 7,
+      "mentions": 8,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-28T04:33:00.781Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "サンリオ福袋ヨド抽選締切間近",
       "name": "サンリオ福袋&ヨド抽選締切間近",
-      "mentions": 3,
+      "mentions": 4,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-11-30T03:57:24.315Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     },
     {
       "key": "一番くじonlineプレミアムバンダイトイザらスメガハウスホビーストックムービック通販アニメイトタカラトミーモールアキバソフマップ駿",
       "name": "一番くじONLINE ★ プレミアムバンダイ ★ トイザらス ★ メガハウス ★ ホビーストック ★ ムービック通販 ★ アニメイト ★ タカラトミーモール ★ アキバ☆ソフマップ ★ 駿",
-      "mentions": 1,
+      "mentions": 2,
       "periodFillRate": 1,
       "routeFillRate": 1,
       "retailMedian": null,
       "marketMedian": null,
       "firstSeen": "2026-12-01T11:30:21.617Z",
-      "lastSeen": "2026-12-01T11:30:21.617Z"
+      "lastSeen": "2026-12-02T08:19:07.915Z"
+    },
+    {
+      "key": "一番くじonlinehmvbooks限定グッズセブンネット限定特典一括検索アニメイトリラックマタワーレコードrilakkuma宝島チャンネルタン",
+      "name": "一番くじONLINE ★ HMV＆BOOKS限定グッズ ★ セブンネット限定特典 一括検索 ★ アニメイト・・・リラックマ ★ タワーレコード・・・RILAKKUMA 宝島チャンネル タン",
+      "mentions": 1,
+      "periodFillRate": 1,
+      "routeFillRate": 1,
+      "retailMedian": null,
+      "marketMedian": null,
+      "firstSeen": "2026-12-02T08:19:07.915Z",
+      "lastSeen": "2026-12-02T08:19:07.915Z"
+    },
+    {
+      "key": "フィギュア1350",
+      "name": "フィギュア (1350)",
+      "mentions": 1,
+      "periodFillRate": 1,
+      "routeFillRate": 1,
+      "retailMedian": 1500,
+      "marketMedian": null,
+      "firstSeen": "2026-12-02T08:19:07.915Z",
+      "lastSeen": "2026-12-02T08:19:07.915Z"
     }
   ],
   "sourceResults": [
@@ -11516,7 +9017,7 @@
       "url": "https://www.pokemon-card.com/products/index.html?dateLowerD=5&dateLowerM=6&dateLowerY=2026&dateUpperD=29&dateUpperM=8&dateUpperY=2027&productType=expansion",
       "title": "商品情報 | ポケモンカードゲーム公式ホームページ",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:08.443Z"
+      "fetchedAt": "2026-12-02T17:59:58.864Z"
     },
     {
       "id": "pokemon-official-mega-dream-ex",
@@ -11525,7 +9026,7 @@
       "url": "https://www.pokemon-card.com/products/index.html?dateLowerD=5&dateLowerM=6&dateLowerY=2026&dateUpperD=29&dateUpperM=8&dateUpperY=2027&productType=expansion",
       "title": "商品情報 | ポケモンカードゲーム公式ホームページ",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:08.977Z"
+      "fetchedAt": "2026-12-02T17:59:59.387Z"
     },
     {
       "id": "pokemon-official-munikisu-zero",
@@ -11534,7 +9035,7 @@
       "url": "https://www.pokemon-card.com/products/index.html?dateLowerD=5&dateLowerM=6&dateLowerY=2026&dateUpperD=29&dateUpperM=8&dateUpperY=2027&productType=expansion",
       "title": "商品情報 | ポケモンカードゲーム公式ホームページ",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:09.090Z"
+      "fetchedAt": "2026-12-02T17:59:59.510Z"
     },
     {
       "id": "pokemon-official-ninja-spinner",
@@ -11543,7 +9044,7 @@
       "url": "https://www.pokemon-card.com/products/index.html?dateLowerD=5&dateLowerM=6&dateLowerY=2026&dateUpperD=29&dateUpperM=8&dateUpperY=2027&productType=expansion",
       "title": "商品情報 | ポケモンカードゲーム公式ホームページ",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:09.214Z"
+      "fetchedAt": "2026-12-02T17:59:59.624Z"
     },
     {
       "id": "pokemon-official-inferno-x",
@@ -11552,7 +9053,7 @@
       "url": "https://www.pokemon-card.com/products/index.html?dateLowerD=5&dateLowerM=6&dateLowerY=2026&dateUpperD=29&dateUpperM=8&dateUpperY=2027&productType=expansion",
       "title": "商品情報 | ポケモンカードゲーム公式ホームページ",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:09.327Z"
+      "fetchedAt": "2026-12-02T17:59:59.748Z"
     },
     {
       "id": "dragonquest-40th",
@@ -11561,7 +9062,7 @@
       "url": "https://www.dragonquest.jp/news/detail/4245/",
       "title": "2026年5月27日で「ドラゴンクエスト」シリーズ40周年！ 様々な記念コンテンツをまとめた特設ページを公開！ | ドラクエ・パラダイス(ドラパラ)ドラゴンクエスト公式サイト | SQUARE ENIX",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:09.711Z",
+      "fetchedAt": "2026-12-02T18:00:00.069Z",
       "newsTitle": "2026年5月27日で「ドラゴンクエスト」シリーズ40周年！ 様々な記念コンテンツをまとめた特設ページを公開！",
       "newsDate": "2026-05-27",
       "signals": [
@@ -11583,7 +9084,7 @@
       "url": "https://www.sej.co.jp/products/hhkuji2605.html",
       "title": "ページが見つかりません｜セブン‐イレブン",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:10.483Z",
+      "fetchedAt": "2026-12-02T18:00:00.524Z",
       "newsTitle": "ページが見つかりません｜セブン‐イレブン",
       "newsDate": "2026-12-02",
       "signals": [
@@ -11601,7 +9102,7 @@
       "url": "https://on-line.1kuji.com/Form/Product/ProductDetail.aspx?bid=IP00002109&pid=sap_0000008448",
       "title": "Just a moment...",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:10.604Z",
+      "fetchedAt": "2026-12-02T18:00:00.627Z",
       "newsTitle": "Just a moment...",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11615,7 +9116,7 @@
       "url": "https://sf.1kuji.com/1kuji_dragonball/portal/special/db_goku/",
       "title": "一番くじ ドラゴンボール THE CHRONICLE OF GOKU フォトギャラリー｜一番くじ『ドラゴンボール』特設サイト",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:11.044Z",
+      "fetchedAt": "2026-12-02T18:00:01.085Z",
       "newsTitle": "一番くじ ドラゴンボール THE CHRONICLE OF GOKU フォトギャラリー｜一番くじ『ドラゴンボール』特設サイト",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11629,13 +9130,12 @@
       "url": "https://hobby.watch.impress.co.jp/docs/news/2044682.html",
       "title": "DMM通販にてガンプラや美少女プラモを対象にした抽選販売が9月5日実施決定！ - HOBBY Watch",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:11.799Z",
+      "fetchedAt": "2026-12-02T18:00:01.832Z",
       "newsTitle": "DMM通販にてガンプラや美少女プラモを対象にした抽選販売が9月5日実施決定！ - HOBBY Watch",
-      "newsDate": "2027-01-30",
+      "newsDate": "2025-09-04",
       "signals": [
         "周年",
         "公式グッズ",
-        "コラボ",
         "記念コンテンツ",
         "発売予定",
         "X話題",
@@ -11651,7 +9151,7 @@
       "url": "https://p-bandai.jp/global_newpc.html",
       "title": "�y�v���~�A���o���_�C�zINTERNATIONAL SHIPPING AVAILABLE�bPREMIUM BANDAI",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:12.426Z",
+      "fetchedAt": "2026-12-02T18:00:02.278Z",
       "newsTitle": "�y�v���~�A���o���_�C�zINTERNATIONAL SHIPPING AVAILABLE�bPREMIUM BANDAI",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11665,7 +9165,7 @@
       "url": "https://store.jp.square-enix.com/category/263/MW36259.html",
       "title": "",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:12.712Z",
+      "fetchedAt": "2026-12-02T18:00:02.876Z",
       "newsTitle": "はぐれメタル",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11679,7 +9179,7 @@
       "url": "https://store.jp.square-enix.com/category/DQMM_R2601/",
       "title": "404- ページが見つかりません。",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:12.922Z",
+      "fetchedAt": "2026-12-02T18:00:03.082Z",
       "newsTitle": "404- ページが見つかりません。",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11693,7 +9193,7 @@
       "url": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site&kupver=salesforce-2.1.0",
       "title": "Restricted access",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:13.701Z",
+      "fetchedAt": "2026-12-02T18:00:03.860Z",
       "newsTitle": "Restricted access",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11707,7 +9207,7 @@
       "url": "https://x.com/pokecachan",
       "title": "Just a moment...",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:13.765Z",
+      "fetchedAt": "2026-12-02T18:00:03.926Z",
       "newsTitle": "Just a moment...",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11721,7 +9221,7 @@
       "url": "https://x.com/PokeGetoinfoMain",
       "title": "Just a moment...",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:13.857Z",
+      "fetchedAt": "2026-12-02T18:00:03.992Z",
       "newsTitle": "Just a moment...",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11735,7 +9235,7 @@
       "url": "https://x.com/pokecamatomeru",
       "title": "Just a moment...",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:13.885Z",
+      "fetchedAt": "2026-12-02T18:00:04.083Z",
       "newsTitle": "Just a moment...",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11749,7 +9249,7 @@
       "url": "https://one-piece.com/news/79661/index.html",
       "title": "【麦わらストア限定】GARRACKスマートウォッチ四皇モデル コラボイベントが開催！ | ニュース | ONE PIECE.com（ワンピース ドットコム）",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:14.857Z",
+      "fetchedAt": "2026-12-02T18:00:04.197Z",
       "newsTitle": "【麦わらストア限定】GARRACKスマートウォッチ四皇モデル コラボイベントが開催！",
       "newsDate": "2026-05-29",
       "signals": [
@@ -11768,7 +9268,7 @@
       "url": "https://one-piece.com/news/79661/index.html",
       "title": "【麦わらストア限定】GARRACKスマートウォッチ四皇モデル コラボイベントが開催！ | ニュース | ONE PIECE.com（ワンピース ドットコム）",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:14.991Z",
+      "fetchedAt": "2026-12-02T18:00:04.347Z",
       "newsTitle": "【麦わらストア限定】GARRACKスマートウォッチ四皇モデル コラボイベントが開催！",
       "newsDate": "2026-05-29",
       "signals": [
@@ -11787,7 +9287,7 @@
       "url": "https://gshock.casio.com/jp/products/recommend/",
       "title": "Access Denied",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:15.125Z",
+      "fetchedAt": "2026-12-02T18:00:04.489Z",
       "newsTitle": "Access Denied",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11801,14 +9301,14 @@
       "url": "https://tenbailabo.com/",
       "title": "転売博士の転売LABO | 転売・せどりで稼げるおすすめの商品（アパレル、スニーカー、ポケカ、ホビーなど）を紹介するブログ。副業を始めたい初心者の方も歓迎！メンバー800人超えの転売オンラインサロンのオーナーもやってます",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:16.230Z",
+      "fetchedAt": "2026-12-02T18:00:06.030Z",
       "newsTitle": "転売博士の転売LABO",
       "newsDate": "2026-11-23",
       "signals": [
         "発売予定"
       ],
       "expandedScanned": 15,
-      "expandedGenerated": 11
+      "expandedGenerated": 10
     },
     {
       "id": "emi-sedori-room-watch",
@@ -11817,7 +9317,7 @@
       "url": "https://emisresaleroom.com/",
       "title": "絵美の転売ルーム | せどり・転売・ポイ活案件お得情報を日々更新していきます！",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:20.204Z",
+      "fetchedAt": "2026-12-02T18:00:12.518Z",
       "newsTitle": "絵美の転売ルーム",
       "newsDate": "2026-12-01",
       "signals": [
@@ -11829,43 +9329,31 @@
     },
     {
       "id": "premium-meal-watch",
-      "ok": true,
-      "status": 200,
-      "url": "https://gentei333.blog.fc2.com/",
-      "title": "三度の飯よりプレミアム",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:20.567Z",
-      "newsTitle": "三度の飯よりプレミアム",
+      "ok": false,
+      "status": 403,
+      "url": "https://error.fc2.com/blog3/",
+      "title": "403 Error - FC2Blog",
+      "keywordFound": false,
+      "fetchedAt": "2026-12-02T18:00:12.731Z",
+      "newsTitle": "403 Error - FC2Blog",
       "newsDate": "2026-12-02",
-      "signals": [
-        "コラボ",
-        "発売予定",
-        "X話題"
-      ],
-      "expandedScanned": 14,
-      "expandedGenerated": 8
+      "signals": [],
+      "expandedScanned": 0,
+      "expandedGenerated": 0
     },
     {
       "id": "shinakan-shortage-blog",
-      "ok": true,
-      "status": 200,
-      "url": "http://spkey.blog114.fc2.com/",
-      "title": "品薄完売ブログ しなかん！",
+      "ok": false,
+      "status": 403,
+      "url": "https://error.fc2.com/blog3/",
+      "title": "403 Error - FC2Blog",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:22.671Z",
-      "newsTitle": "品薄完売ブログ しなかん！",
-      "newsDate": "2026-11-30",
-      "signals": [
-        "周年",
-        "特設ページ",
-        "公式グッズ",
-        "コラボ",
-        "記念コンテンツ",
-        "発売予定",
-        "可愛い系"
-      ],
-      "expandedScanned": 30,
-      "expandedGenerated": 22
+      "fetchedAt": "2026-12-02T18:00:12.929Z",
+      "newsTitle": "403 Error - FC2Blog",
+      "newsDate": "2026-12-02",
+      "signals": [],
+      "expandedScanned": 0,
+      "expandedGenerated": 0
     },
     {
       "id": "kanae-resale-watch",
@@ -11874,7 +9362,7 @@
       "url": "https://x.com/KanaeKanri20674?lang=ja",
       "title": "Just a moment...",
       "keywordFound": false,
-      "fetchedAt": "2026-12-02T08:19:29.775Z",
+      "fetchedAt": "2026-12-02T18:00:12.964Z",
       "newsTitle": "Just a moment...",
       "newsDate": "2026-12-02",
       "signals": [],
@@ -11890,7 +9378,7 @@
       "url": "https://www.dragonquest.jp/news/detail/4245/",
       "title": "2026年5月27日で「ドラゴンクエスト」シリーズ40周年！ 様々な記念コンテンツをまとめた特設ページを公開！ | ドラクエ・パラダイス(ドラパラ)ドラゴンクエスト公式サイト | SQUARE ENIX",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.847Z"
+      "fetchedAt": "2026-12-02T18:00:41.019Z"
     },
     {
       "id": "candidate-route:https://store.jp.square-enix.com/category/263/MW36259.html",
@@ -11899,7 +9387,7 @@
       "url": "https://store.jp.square-enix.com/category/263/MW36259.html",
       "title": "",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.922Z"
+      "fetchedAt": "2026-12-02T18:00:41.187Z"
     },
     {
       "id": "candidate-route:https://store.jp.square-enix.com/category/DQMM_R2601/",
@@ -11908,7 +9396,7 @@
       "url": "https://store.jp.square-enix.com/category/DQMM_R2601/",
       "title": "404- ページが見つかりません。",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.943Z"
+      "fetchedAt": "2026-12-02T18:00:41.115Z"
     },
     {
       "id": "candidate-route:https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site&kupver=salesforce-2.1.0",
@@ -11917,7 +9405,7 @@
       "url": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site&kupver=salesforce-2.1.0",
       "title": "Restricted access",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.913Z"
+      "fetchedAt": "2026-12-02T18:00:41.168Z"
     },
     {
       "id": "candidate-route:https://one-piece.com/news/79661/index.html",
@@ -11926,7 +9414,7 @@
       "url": "https://one-piece.com/news/79661/index.html",
       "title": "【麦わらストア限定】GARRACKスマートウォッチ四皇モデル コラボイベントが開催！ | ニュース | ONE PIECE.com（ワンピース ドットコム）",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.755Z"
+      "fetchedAt": "2026-12-02T18:00:40.898Z"
     },
     {
       "id": "candidate-route:https://gshock.casio.com/jp/products/recommend/",
@@ -11935,7 +9423,7 @@
       "url": "https://gshock.casio.com/jp/products/recommend/",
       "title": "Access Denied",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:58.735Z"
+      "fetchedAt": "2026-12-02T18:00:41.039Z"
     },
     {
       "id": "candidate-route:https://tenbailabo.com/",
@@ -11944,16 +9432,7 @@
       "url": "https://tenbailabo.com/",
       "title": "転売博士の転売LABO | 転売・せどりで稼げるおすすめの商品（アパレル、スニーカー、ポケカ、ホビーなど）を紹介するブログ。副業を始めたい初心者の方も歓迎！メンバー800人超えの転売オンラインサロンのオーナーもやってます",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:59.888Z"
-    },
-    {
-      "id": "candidate-route:https://www.pokemoncenter-online.com/4521329435053.html",
-      "ok": false,
-      "status": 403,
-      "url": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261203ec&ver=v3-javascript-3.7.10&cver=269&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site%2Fja_JP%2FProduct-Show%3Fpid%3D4521329435053&kupver=salesforce-2.1.0",
-      "title": "Restricted access",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:59.221Z"
+      "fetchedAt": "2026-12-02T18:00:41.793Z"
     },
     {
       "id": "candidate-route:https://tenbailabo.com/starbucks-lucky-bag-2027",
@@ -11962,16 +9441,16 @@
       "url": "https://tenbailabo.com/starbucks-lucky-bag-2027",
       "title": "【2026/11/4〜抽選】スターバックス福袋 2027 | 転売博士の転売LABO",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.205Z"
+      "fetchedAt": "2026-12-02T18:00:41.908Z"
     },
     {
       "id": "candidate-route:https://www.amazon.co.jp/dp/B0H4PQ6LR5",
       "ok": true,
       "status": 200,
       "url": "https://www.amazon.co.jp/dp/B0H4PQ6LR5",
-      "title": "Amazon.co.jp: ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX : おもちゃ",
+      "title": "Amazon.co.jp",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:19:59.522Z"
+      "fetchedAt": "2026-12-02T18:00:41.443Z"
     },
     {
       "id": "candidate-route:https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
@@ -11980,7 +9459,7 @@
       "url": "https://tenbailabo.com/category/%e3%83%9d%e3%82%b1%e3%82%ab",
       "title": "「ポケカ」の記事一覧 | 転売博士の転売LABO",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.250Z"
+      "fetchedAt": "2026-12-02T18:00:42.376Z"
     },
     {
       "id": "candidate-route:https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
@@ -11989,7 +9468,7 @@
       "url": "https://tenbailabo.com/category/%e3%83%af%e3%83%b3%e3%83%94%e3%83%bc%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%89",
       "title": "「ワンピースカード」の記事一覧 | 転売博士の転売LABO",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.265Z"
+      "fetchedAt": "2026-12-02T18:00:42.403Z"
     },
     {
       "id": "candidate-route:https://emisresaleroom.com/",
@@ -11998,97 +9477,16 @@
       "url": "https://emisresaleroom.com/",
       "title": "絵美の転売ルーム | せどり・転売・ポイ活案件お得情報を日々更新していきます！",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.045Z"
+      "fetchedAt": "2026-12-02T18:00:42.233Z"
     },
     {
-      "id": "candidate-route:https://gentei333.blog.fc2.com/",
-      "ok": true,
-      "status": 200,
-      "url": "https://gentei333.blog.fc2.com/",
-      "title": "三度の飯よりプレミアム",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.385Z"
-    },
-    {
-      "id": "candidate-route:https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "ok": true,
-      "status": 200,
-      "url": "https://www.amazon.co.jp/gp/bestsellers/books?&amp;linkCode=ll2&amp;tag=goo0d3-22&amp;linkId=f6c298a486734794c2cc4ad0e1fcbff3&amp;ref_=as_li_ss_tl",
-      "title": "Amazon.co.jp 売れ筋ランキング: 本 の中で最も人気のある商品です",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.784Z"
-    },
-    {
-      "id": "candidate-route:https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2398850&pid=884524679&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhbst-store%2F4904810093602.html",
-      "ok": true,
-      "status": 200,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2398850&pid=884524679&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhbst-store%2F4904810093602.html",
-      "title": "",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.604Z"
-    },
-    {
-      "id": "candidate-route:https://www.amiami.jp/",
+      "id": "candidate-route:https://error.fc2.com/blog3/",
       "ok": false,
       "status": 403,
-      "url": "https://www.amiami.jp/",
-      "title": "Just a moment...",
+      "url": "https://error.fc2.com/blog3/",
+      "title": "403 Error - FC2Blog",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.584Z"
-    },
-    {
-      "id": "candidate-route:http://spkey.blog114.fc2.com/",
-      "ok": true,
-      "status": 200,
-      "url": "http://spkey.blog114.fc2.com/",
-      "title": "品薄完売ブログ しなかん！",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:00.570Z"
-    },
-    {
-      "id": "candidate-route:http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "ok": true,
-      "status": 200,
-      "url": "http://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2447355&pid=879742726&vc_url=http%3A%2F%2Fwww.amazon.co.jp%2Fgp%2Fmovers-and-shakers%2Fbooks%2Fref%3Dzg_bsms_nav_d_1_d%3Ftag%3Dvc-22%26linkCode%3Dure",
-      "title": "",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.280Z"
-    },
-    {
-      "id": "candidate-route:https://limited.yodobashi.com/",
-      "ok": true,
-      "status": 200,
-      "url": "https://limited.yodobashi.com/",
-      "title": "ヨドバシ・ドット・コム 人気商品抽選|ヨドバシ.com",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.576Z"
-    },
-    {
-      "id": "candidate-route:https://www.dmm.com/",
-      "ok": true,
-      "status": 200,
-      "url": "https://www.dmm.com/",
-      "title": "DMM.com - DMM TV・ゲーム・動画・電子書籍・英会話・FX等の総合サイト",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.732Z"
-    },
-    {
-      "id": "candidate-route:https://hb.afl.rakuten.co.jp/ichiba/10794ced.d336f8f4.10794cee.60f1ec23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhmvjapan%2F16238940%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjgweDgwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjAsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
-      "ok": false,
-      "status": 404,
-      "url": "https://item.rakuten.co.jp/hmvjapan/16238940/?scid=af_pc_etc&sc2id=af_101_0_0",
-      "title": "�ڳ�ŷ�Ծ�ۥ��顼",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:02.413Z"
-    },
-    {
-      "id": "candidate-route:https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "ok": true,
-      "status": 200,
-      "url": "https://www.jp.square-enix.com/goods/kuji/monstermaster/",
-      "title": "ドラゴンクエストふくびき所スペシャル～モンスターマスターと仲間たち編～ | SQUARE ENIX",
-      "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.593Z"
+      "fetchedAt": "2026-12-02T18:00:42.446Z"
     },
     {
       "id": "candidate-route:https://x.com/KanaeKanri20674?lang=ja",
@@ -12097,7 +9495,7 @@
       "url": "https://x.com/KanaeKanri20674?lang=ja",
       "title": "Just a moment...",
       "keywordFound": true,
-      "fetchedAt": "2026-12-02T08:20:01.364Z"
+      "fetchedAt": "2026-12-02T18:00:42.465Z"
     }
   ]
 }
